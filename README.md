@@ -1,11 +1,42 @@
 # ✨ My First HTML Project
 
-My first step into **Web Development!** 💻🚀
+A simple education webpage created as my first HTML project while learning the basics of web development.
 
-I created this simple **Education Page** as my first HTML project while learning the basics of web development. 📚
+## 🌐 Live Demo
 
-This project marks the beginning of my journey in creating websites and learning new technologies. 🌱
+https://mantashaarain08.github.io/MY-FIRST-HTML-PROJECT/
 
-### 🌐 Live Demo
+## 📌 About The Project
 
-[View Website](https://mantashaarain08.github.io/MY-FIRST-HTML-PROJECT/)
+My First HTML Project is a simple educational webpage created to practice the fundamentals of HTML and understand how a basic webpage is structured.
+
+The page presents education-related information along with personal information, a list of courses, contact details, and a footer.
+
+This project represents one of my first steps into web development and helped me understand the basic structure and elements used to create a webpage.
+
+## ✨ Features
+
+- Simple education-themed webpage
+- Education page heading and tagline
+- Personal information section
+- Education information section
+- Courses offered section
+- Contact information section
+- Footer with copyright information
+- Uses basic HTML structure
+- Beginner-friendly project
+
+## 🛠️ Technologies Used
+
+- HTML5
+- Git
+- GitHub
+- GitHub Pages
+
+## 📂 Project Structure
+
+```text
+MY-FIRST-HTML-PROJECT/
+│
+├── index.html
+└── README.md
